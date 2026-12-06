@@ -2,7 +2,7 @@
 # release you target. A mismatch is the usual cause of an add-on that compiles but crashes at runtime.
 # The Fabric mod's per-version dependencies live in fabric/versions/<node>/gradle.properties.
 [versions]
-detekt = "2.0.0-alpha.6"
+detekt = "2.0.0-alpha.7"
 jdk = "25"
 
 minecraft = "26.3"
